@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <title>Jay</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </head>
+
+  <body>
+    <div class="width">
+      <!-- Name -->
+      <header class="name">
+        <h1>Hello. I'm Jay.</h1>
+      </header>
+
+      <!-- About -->
+      <section class="about">
+        <h2>A bit about me:</h2>
+        <ul>
+          <li>UC Davis '22</li>
+          <li>SF Bay Area/Austin, TX</li>
+          <li>3 years post-graduate experience working in an ED</li>
+          <li>Currently in PA school in the Austin, TX area</li>
+          <li>interested in a transition to tech</li>
+          <li>self-taught developer</li>
+          <li>Beginner in HTML/CSS/JS</li>
+        </ul>
+
+        <h2>Finished Projects</h2>
+      </section>
+    </div>
+
+    <div class="width2">
+
+      <section class="PROJECTS">
+        <h3>An Email Generator (November 2025)</h3>
+
+        <div class="FOURSITE">
+          <div class="preview-and-clickable-link">
+            <a href="https://jjjayjackson.github.io/foursite-email-generator/" target="_blank">
+              <img
+                src="images/foursite.jpg"
+                alt="Screenshot of my second official project."
+                class="foursitepicture"
+              />
+            </a>
+          </div>
+
+          <div class="RATIONALE">
+            <h4>Background</h4>
+            <p>At the ED that I used to work at, to submit a piece of equipment for repair we would need to fill out a form with very specific information. I thought to myself: why am I inputting all the same information when the only information changing is the name of the requester and the work order number?</p>
+            <h4>What I did</h4>
+            <p>It's really just simple JavaScript. The user inputs two entries which are placed into blanks and outputed as a final message. I added two buttons for convenience for the user—one to go straight to email and the other to copy-paste it into an email should the user want that option.</p>
+          </div>
+
+        </div>
+
+      </section>
+
+    </div>
+
+    <footer class="footer">
+      <p>©<span id="year"></span> Jay. All rights reserved.</p>
+    </footer>
+
+  <script src="script.js"></script>
+  </body>
+</html>
